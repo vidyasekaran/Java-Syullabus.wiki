@@ -440,3 +440,151 @@ The Vector Class
 The Stack Class 
 
 
+The Dictionary Class 
+
+
+The Map Interface 
+
+
+The Hashtable Class
+
+
+The Properties Class
+
+The BitSet Class 
+
+
+The Collection Algorithms 
+
+
+How to Use an Iterator ? 
+
+
+How to Use a Comparator ? 
+
+
+Summary 
+
+
+30. Java – Generics 
+
+
+Generic 
+
+Methods
+
+Bounded Type 
+
+Parameters
+
+Generic Classes
+
+31. Java – Serialization
+
+Serializing an Object 
+
+
+Deserializing an Object
+
+32. Java – Networking
+
+URL Processing 
+
+
+URL Class Methods
+
+URLConnections Class Methods
+
+Socket Programming 
+
+
+ServerSocket Class Methods 
+
+
+Socket Class Methods
+
+InetAddress Class Methods
+
+
+Socket Client Example 
+
+
+Socket Server Example 
+
+
+33. Java – Sending E-mail
+
+Send a Simple E-mail 
+
+
+Send an HTML E-mail
+
+Send Attachment in E-mail.M
+
+
+User Authentication Part
+
+34. Java – Multithreading 
+
+
+Life Cycle of a Thread 
+
+Thread Priorities
+
+Create a Thread by Implementing a Runnable Interface 
+
+
+Create a Thread by Extending a Thread Class 
+
+
+Thread Methods
+
+Major Java Multithreading Concepts 
+Thread Synchronization
+
+Interthread Communication
+
+
+Thread Deadlock
+
+Thread Control
+
+35. Java – Applet Basics
+
+Life Cycle of an Applet
+
+A "Hello, World" Applet
+
+**The Applet Class **
+
+Invoking an Applet
+
+HTML <applet> Tag
+
+HTML Attribute Reference 
+
+
+HTML Events Reference 
+
+
+Getting Applet Parameters
+
+Specifying Applet Parameters 
+
+Application Conversion to Applets
+
+
+Event Handling 
+
+Displaying Images
+
+Playing Audio
+
+**Java – Documentation **
+
+Comments
+
+What is Javadoc? 
+
+The javadoc Tags 
+
