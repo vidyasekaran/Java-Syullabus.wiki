@@ -1,10 +1,10 @@
 
-Core JAVA
+**Core JAVA**
 
 • Introduction
 
 
-Basic Language Elements:
+**Basic Language Elements:**
 
 Lexical Tokens
 
@@ -27,14 +27,14 @@ Local Variables
 
 Instance Variables 
 
-
 Class/static Variables
 
 
-Operators Assignments
+**Operators Assignments**
 
 
 • Operators and Expressions
+
 
 Java – Basic operators
 
@@ -63,9 +63,36 @@ Precedence of Java Operators
 • Control Flow Statements
 
 
-• Methods
+• **Methods**
 
-Java Access Modifiers
+**Creating Method **
+
+
+Method Calling 
+
+The void Keyword
+
+
+Passing Parameters by Value
+
+
+Method Overloading 
+
+
+Using Command-Line Arguments
+
+
+The Constructors
+
+Parameterized Constructor 
+
+The this keyword 
+
+Variable Arguments(var-args) 
+
+The finalize( ) Method 
+
+**Java Access Modifiers**
 
 Java Non-Access Modifiers
 
