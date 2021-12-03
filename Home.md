@@ -1,0 +1,78 @@
+Welcome to the Java-Syullabus wiki!
+
+
+Core JAVA
+
+• Introduction
+
+
+Basic Language Elements:
+
+Lexical Tokens
+
+Identifiers
+
+Keywords 
+
+Literals
+
+Comments 
+
+Primitive 
+
+Datatypes 
+
+Operators Assignments
+
+
+• Operators and Expressions
+
+
+• Control Flow Statements
+
+
+• Methods
+
+
+• Object-Oriented Programming
+
+
+
+Object Oriented Programming 
+
+• Objects and Classes, Using Java Objects, Class Fundamentals , Object & Object reference , 
+Object Life time , Garbage Collection, Creating and Operating Objects , Constructor & 
+initialization code block, Access Control, Modifiers, methods Nested , 
+Inner Class &Anonymous Classes ,Abstract Class & Interfaces Defining 
+Methods, Argument Passing Mechanism , Method Overloading, Recursion,
+Dealing with Static Members, Finalize() Method, Native Method. Use of 
+“this “ reference, Use of Modifiers with Classes & Methods, Design of 
+Accessors and Mutator Methods Cloning Objects, shallow and deep 
+cloning, Generic Class Types.
+
+
+Extending Classes and Inheritance
+
+
+Use and Benefits of Inheritance in OOP, Types of Inheritance in Java, 
+Inheriting Data members and Methods , Role of Constructors in 
+inheritance , Overriding Super Class Methods ,Use of “super” ,
+Polymorphism in inheritance ,Type Compatibility and Conversion 
+Implementing interfaces.
+
+
+
+
+• Exception Handling
+• Input/Output Streams
+• Collection Framework
+• Inner Classes
+• Introduction to Threads
+• Interfaces and Abstract Classes
+• Serialization
+• Generics
+• Annotations
+• Reflection 
+
+
+
