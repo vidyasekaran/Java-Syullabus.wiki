@@ -1,5 +1,3 @@
-Welcome to the Java-Syullabus wiki!
-
 
 Core JAVA
 
