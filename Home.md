@@ -496,8 +496,7 @@ Send Attachment in E-mail.M
 
 User Authentication Part
 
-Java – Multithreading 
-
+**Java – Multithreading**
 
 Life Cycle of a Thread 
 
@@ -505,13 +504,12 @@ Thread Priorities
 
 Create a Thread by Implementing a Runnable Interface 
 
-
 Create a Thread by Extending a Thread Class 
-
 
 Thread Methods
 
 Major Java Multithreading Concepts 
+
 Thread Synchronization
 
 Interthread Communication
@@ -521,7 +519,7 @@ Thread Deadlock
 
 Thread Control
 
-Java – Applet Basics
+**Java – Applet Basics**
 
 Life Cycle of an Applet
 
