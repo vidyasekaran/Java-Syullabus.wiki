@@ -106,7 +106,7 @@ Dealing with Static Members, Finalize() Method, Native Method. Use of
 Accessors and Mutator Methods Cloning Objects, shallow and deep 
 cloning, Generic Class Types.
 
-**Java – Inheritance **
+**Java – Inheritance**
 
 extends Keyword
 
