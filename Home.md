@@ -20,8 +20,8 @@ Primitive
 
 Datatypes 
 
-**Variables**
 
+**Variables**
 
 Local Variables
 
@@ -36,29 +36,21 @@ Class/static Variables
 • Operators and Expressions
 
 
-Java – Basic operators
-
+**Java – Basic operators**
 
 The Arithmetic Operators
 
-
 The Relational Operators
-
 
 The Bitwise Operators
 
-
 The Logical Operators
-
 
 The Assignment Operators
 
-
 Miscellaneous Operators
 
-
 Precedence of Java Operators
-
 
 • Control Flow Statements
 
@@ -67,20 +59,15 @@ Precedence of Java Operators
 
 **Creating Method **
 
-
 Method Calling 
 
 The void Keyword
 
-
 Passing Parameters by Value
-
 
 Method Overloading 
 
-
 Using Command-Line Arguments
-
 
 The Constructors
 
@@ -99,7 +86,6 @@ Java Non-Access Modifiers
 The Static Modifier
 
 The Final Modifier
-
 
 The Abstract Modifier
 
@@ -120,21 +106,18 @@ Dealing with Static Members, Finalize() Method, Native Method. Use of
 Accessors and Mutator Methods Cloning Objects, shallow and deep 
 cloning, Generic Class Types.
 
-Java – Inheritance k
+**Java – Inheritance **
 
 extends Keyword
 
 
 Sample Code
 
-
 The super keyword
-
 
 Invoking Superclass Constructor 
 
 IS-A Relationship
-
 
 The instanceof Keyword
 
@@ -142,8 +125,7 @@ HAS-A relationship
 
 Types of Inheritance
 
-
-22. Java – Overriding
+**Java – Overriding**
 
 Rules for Method Overriding
 
@@ -154,20 +136,15 @@ Using the super Keyword
 Virtual Methods
 
 
-24. Java – Abstraction
-
+**Java – Abstraction**
 
 Abstract Class 
 
-
 Inheriting the Abstract Class
-
 
 Abstract Methods
 
-
 Extending Classes and Inheritance
-
 
 Use and Benefits of Inheritance in OOP, Types of Inheritance in Java, 
 Inheriting Data members and Methods , Role of Constructors in 
@@ -177,9 +154,8 @@ Implementing interfaces.
 
 
 
-
-• Exception Handling
-
+**Execption**
+ 
 The Idea behind Exception ,Exceptions & Errors ,Types of Exception 
 ,Control Flow In Exceptions, JVM reaction to Exceptions ,Use of try, catch, 
 finally, throw, throws in Exception Handling ,In-built and User Defined 
@@ -196,28 +172,28 @@ Exceptions, Checked and Un-Checked Exceptions.
 • Annotations
 • Reflection 
 
-Package
+**Package**
 
 Organizing Classes and Interfaces in Packages , Package as Access 
 Protection , Defining Package ,CLASSPATH Setting for Packages , Making 
 JAR Files for Library Packages Import and Static Import Naming 
 Convention For Packages.
 
-Array & String :
+**Array & String :**
 
 Defining an Array, Initializing & Accessing Array, Multi –Dimensional 
 Array, Operation on String, Mutable & Immutable String, Using Collection 
 Bases Loop for String, Tokenizing a String, Creating Strings using 
 StringBuffer .
 
-Thread :
+**Thread :**
 
 Understanding Threads , Needs of Multi-Threaded Programming ,Thread 
 Life-Cycle, Thread Priorities ,Synchronizing Threads, Inter Communication 
 of Threads ,Critical Factor in Thread –DeadLock,
 
 
-A Collection of Useful Classes
+**A Collection of Useful Classes**
 
 Utility Methods for Arrays ,Observable and Observer Objects , Date & 
 Times ,Using Scanner Regular Expression, Input/Output Operation in 
@@ -227,7 +203,7 @@ Streams, Working with File Object, File I/O Basics, Reading and Writing to
 Files, Buffer and Buffer Management, Read/Write Operations with File 
 Channel, Serializing Objects .
 
-GUI Programming
+**GUI Programming**
 
 Designing Graphical User Interfaces in Java, Components and Containers, 
 Basics of Components, Using Containers, Layout Managers, AWT 
@@ -237,7 +213,7 @@ Framework : Collections of Objects , Collection Types, Sets , Sequence, Map,
 Understanding Hashing, Use of ArrayList & Vector.
 
 
-Event Handling
+**Event Handling**
 
 Event-Driven Programming in Java, Event- Handling Process, Event-
 Handling Mechanism, The Delegation Model of Event Handling, Event 
@@ -245,13 +221,13 @@ Classes, Event Sources, Event Listeners, Adapter Classes as Helper
 Classes in Event Handling.
 
 
-Database Programming using JDBC
+**Database Programming using JDBC**
 
 Introduction to JDBC,JDBC Drivers & Architecture, CURD operation Using 
 JDBC, Connecting to non-conventional Databases.
 
 
-Java Server Technologies
+**Java Server Technologies**
 
 
 Servlet
@@ -262,7 +238,7 @@ Servlets, Exploring Deployment , Descriptor (web.xml), Handling Request
 and Response.
 
 
-Java – Date & Time 
+**Java – Date & Time **
 
 
 Getting Current Date & Time
@@ -374,7 +350,7 @@ The Hashtable
 The Properties
 
 
-29. Java – Collections Framework 
+**Java – Collections Framework **
 
 
 The Collection Interfaces
@@ -466,7 +442,7 @@ How to Use a Comparator ?
 Summary 
 
 
-30. Java – Generics 
+**Java – Generics **
 
 
 Generic 
@@ -477,25 +453,23 @@ Bounded Type
 
 Parameters
 
-Generic Classes
+**Generic Classes**
 
-31. Java – Serialization
+**Java – Serialization**
 
 Serializing an Object 
 
+**Deserializing an Object**
 
-Deserializing an Object
-
-32. Java – Networking
+**Java – Networking**
 
 URL Processing 
-
 
 URL Class Methods
 
 URLConnections Class Methods
 
-Socket Programming 
+**Socket Programming **
 
 
 ServerSocket Class Methods 
@@ -505,14 +479,12 @@ Socket Class Methods
 
 InetAddress Class Methods
 
-
 Socket Client Example 
-
 
 Socket Server Example 
 
 
-33. Java – Sending E-mail
+**Java – Sending E-mail**
 
 Send a Simple E-mail 
 
@@ -524,7 +496,7 @@ Send Attachment in E-mail.M
 
 User Authentication Part
 
-34. Java – Multithreading 
+Java – Multithreading 
 
 
 Life Cycle of a Thread 
@@ -549,7 +521,7 @@ Thread Deadlock
 
 Thread Control
 
-35. Java – Applet Basics
+Java – Applet Basics
 
 Life Cycle of an Applet
 
@@ -572,7 +544,6 @@ Getting Applet Parameters
 Specifying Applet Parameters 
 
 Application Conversion to Applets
-
 
 Event Handling 
 
