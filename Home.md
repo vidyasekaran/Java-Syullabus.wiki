@@ -255,5 +255,33 @@ Regular Expression Syntax
 
 Methods of the Matcher Class 
 
+**Java – Files and I/O **
+
+
+Stream 
+
+
+Standard Streams
+
+
+Reading and Writing Files
+
+
+ByteArrayInputStream
+
+
+DataInputStream
+
+
+FileOutputStream
+
+
+ByteArrayOutputStream
+
+
+DataOutputStream
+
+File Navigation and I/O
+
 
 
