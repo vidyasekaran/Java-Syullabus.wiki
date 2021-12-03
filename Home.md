@@ -82,5 +82,18 @@ Protection , Defining Package ,CLASSPATH Setting for Packages , Making
 JAR Files for Library Packages Import and Static Import Naming 
 Convention For Packages.
 
+Array & String :
+
+Defining an Array, Initializing & Accessing Array, Multi –Dimensional 
+Array, Operation on String, Mutable & Immutable String, Using Collection 
+Bases Loop for String, Tokenizing a String, Creating Strings using 
+StringBuffer .
+
+Thread :
+
+Understanding Threads , Needs of Multi-Threaded Programming ,Thread 
+Life-Cycle, Thread Priorities ,Synchronizing Threads, Inter Communication 
+of Threads ,Critical Factor in Thread –DeadLock,
+
 
 
