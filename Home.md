@@ -120,6 +120,51 @@ Dealing with Static Members, Finalize() Method, Native Method. Use of
 Accessors and Mutator Methods Cloning Objects, shallow and deep 
 cloning, Generic Class Types.
 
+Java – Inheritance k
+
+extends Keyword
+
+
+Sample Code
+
+
+The super keyword
+
+
+Invoking Superclass Constructor 
+
+IS-A Relationship
+
+
+The instanceof Keyword
+
+HAS-A relationship
+
+Types of Inheritance
+
+
+22. Java – Overriding
+
+Rules for Method Overriding
+
+Using the super Keyword 
+
+23. Java – Polymorphism 
+
+Virtual Methods
+
+
+24. Java – Abstraction
+
+
+Abstract Class 
+
+
+Inheriting the Abstract Class
+
+
+Abstract Methods
+
 
 Extending Classes and Inheritance
 
