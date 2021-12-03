@@ -60,6 +60,13 @@ Implementing interfaces.
 
 
 • Exception Handling
+
+The Idea behind Exception ,Exceptions & Errors ,Types of Exception 
+,Control Flow In Exceptions, JVM reaction to Exceptions ,Use of try, catch, 
+finally, throw, throws in Exception Handling ,In-built and User Defined 
+Exceptions, Checked and Un-Checked Exceptions.
+
+
 • Input/Output Streams
 • Collection Framework
 • Inner Classes
@@ -69,6 +76,13 @@ Implementing interfaces.
 • Generics
 • Annotations
 • Reflection 
+
+Package
+
+Organizing Classes and Interfaces in Packages , Package as Access 
+Protection , Defining Package ,CLASSPATH Setting for Packages , Making 
+JAR Files for Library Packages Import and Static Import Naming 
+Convention For Packages.
 
 
 
