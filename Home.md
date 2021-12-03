@@ -255,7 +255,7 @@ Regular Expression Syntax
 
 Methods of the Matcher Class 
 
-**Java – Files and I/O **
+**Java – Files and I/O**
 
 
 Stream 
