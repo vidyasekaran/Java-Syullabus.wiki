@@ -96,4 +96,49 @@ Life-Cycle, Thread Priorities ,Synchronizing Threads, Inter Communication
 of Threads ,Critical Factor in Thread –DeadLock,
 
 
+A Collection of Useful Classes
+
+Utility Methods for Arrays ,Observable and Observer Objects , Date & 
+Times ,Using Scanner Regular Expression, Input/Output Operation in 
+Java(java.io Package),Streams and the new I/O Capabilities 
+,Understanding Streams, The Classes for Input and Output, The Standard 
+Streams, Working with File Object, File I/O Basics, Reading and Writing to 
+Files, Buffer and Buffer Management, Read/Write Operations with File 
+Channel, Serializing Objects .
+
+GUI Programming
+
+Designing Graphical User Interfaces in Java, Components and Containers, 
+Basics of Components, Using Containers, Layout Managers, AWT 
+Components, Adding a Menu to Window, Extending GUI Features Using 
+Swing Components, Java Utilities (java.util Package) The Collection 
+Framework : Collections of Objects , Collection Types, Sets , Sequence, Map, 
+Understanding Hashing, Use of ArrayList & Vector.
+
+
+Event Handling
+
+Event-Driven Programming in Java, Event- Handling Process, Event-
+Handling Mechanism, The Delegation Model of Event Handling, Event 
+Classes, Event Sources, Event Listeners, Adapter Classes as Helper 
+Classes in Event Handling.
+
+
+Database Programming using JDBC
+
+Introduction to JDBC,JDBC Drivers & Architecture, CURD operation Using 
+JDBC, Connecting to non-conventional Databases.
+
+
+Java Server Technologies
+
+
+Servlet
+
+Web Application Basics, Architecture and challenges of Web Application, 
+Introduction to servlet, Servlet life cycle, Developing and Deploying 
+Servlets, Exploring Deployment , Descriptor (web.xml), Handling Request 
+and Response.
+
+
 
