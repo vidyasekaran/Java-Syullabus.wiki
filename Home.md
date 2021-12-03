@@ -279,7 +279,7 @@ Methods of the Matcher Class
 **Java – Files and I/O**
 
 
-Stream 
+**Stream** 
 
 
 Standard Streams
