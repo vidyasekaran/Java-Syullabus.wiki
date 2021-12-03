@@ -36,10 +36,6 @@ Operators Assignments
 
 • Object-Oriented Programming
 
-
-
-Object Oriented Programming 
-
 • Objects and Classes, Using Java Objects, Class Fundamentals , Object & Object reference , 
 Object Life time , Garbage Collection, Creating and Operating Objects , Constructor & 
 initialization code block, Access Control, Modifiers, methods Nested , 
