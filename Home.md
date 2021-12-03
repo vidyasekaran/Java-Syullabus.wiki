@@ -20,10 +20,44 @@ Primitive
 
 Datatypes 
 
+**Variables**
+
+
+Local Variables
+
+Instance Variables 
+
+
+Class/static Variables
+
+
 Operators Assignments
 
 
 • Operators and Expressions
+
+Java – Basic operators
+
+
+The Arithmetic Operators
+
+
+The Relational Operators
+
+
+The Bitwise Operators
+
+
+The Logical Operators
+
+
+The Assignment Operators
+
+
+Miscellaneous Operators
+
+
+Precedence of Java Operators
 
 
 • Control Flow Statements
