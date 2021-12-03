@@ -284,4 +284,27 @@ DataOutputStream
 File Navigation and I/O
 
 
+**Java – Inner Classes**
+
+Nested Classes
+
+
+Inner Classes (Non-static Nested Classes) 
+
+
+Accessing the Private Members 
+
+
+Method-local Inner Class
+
+
+Anonymous Inner Class
+
+
+Anonymous Inner Class as Argument
+
+
+Static Nested Class
+
+
 
